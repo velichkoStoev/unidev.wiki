@@ -1,0 +1,2 @@
+ - use Repository pattern in order to slim the controllers and ease the testing
+ - create Request ( or ParticipationRequest) model/controller and move the request logic from the Message there
