@@ -2,7 +2,7 @@ In order to run feature specs with the `js: true` option this project uses the [
 
 Follow the configuration steps stated [here](https://github.com/thoughtbot/capybara-webkit/blob/master/README.md) to setup your testing tools properly. 
 
-If you are using Linux, you might need to install the following packages:
+If you are using Linux, you might need to install the following packages ([source](http://tutorials.jumpstartlab.com/topics/capybara/capybara_with_selenium_and_webkit.html)):
 ```
 sudo apt-get install xvfb
 sudo apt-get install x11-xkb-utils
